@@ -93,7 +93,6 @@ Technologies I'm working with:
 * React and Next.js
 * TypeScript
 * Tailwind CSS
-* React Three Fiber and Drei
 
 I'm also continuing to improve my backend development skills and software engineering practices.
 
